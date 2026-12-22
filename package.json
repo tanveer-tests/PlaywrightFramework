@@ -1,0 +1,31 @@
+{
+  "name": "playwright-framework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright (JavaScript) UI tests for the Locatrix automation sandbox",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "allure:generate": "allure generate ./allure-results -o ./allure-report",
+    "allure:open": "allure open ./allure-report",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.66.1",
+    "allure": "^3.34.1",
+    "allure-playwright": "^3.16.0",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-playwright": "^2.12.3",
+    "globals": "^17.15.1",
+    "prettier": "^3.10.3"
+  }
+}
